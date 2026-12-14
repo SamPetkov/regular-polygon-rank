@@ -1,0 +1,4 @@
+g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0
+[EXACT_CYCLES L=29 -> n=29] total=395 killed_sup=0 killed_det=395 SURVIVED=0
+[EXACT_CYCLES L=29 -> n=28] cycles=395 patterns=22910 killed_sup=0 killed_det=22910 SURVIVED_PATTERNS=0 SURVIVED_CYCLES=0
+[POS CONTROL S_16 d=4 m=8 p=97] N=78 ell=5 s=4 p2=0 qrk=10 tgt=11 excluded=NO(GOOD!)

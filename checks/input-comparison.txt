@@ -1,0 +1,8 @@
+Verified the SHA-256 digests of all 28 code, data and reference files.
+[PASS 2/5] Exact Q^5 polytope catalog: 322/322 simplicial, 9/9 extreme vertices, exact Gale nullspace, 0 isomorphic pairs in 4.23s
+[PASS 3/5] Zero-float cyclotomic + 200-bit Sturm/Chebyshev exact sign tables (n=24..29): global floor > 7.875488e-4 in 10.96s
+[PASS 5/5] Authenticated 395 polytopal 29-cycles (100% embedded in certified Q^5 polytopes, 0 dupes): n=29 refuted (sup=0, det=395) & 29->28 refuted 22,910/22,910 (sup=0, det=22910) in 4.31s
+All 322 selected identifiers, facet counts and facet sets agree.
+All 395 length-29 canonical cycles agree.
+Regenerated all 274,233 bytes of the C++ header.
+All 113,049 archived determinant signs agree with the arithmetic verifier.
