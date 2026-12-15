@@ -11,6 +11,18 @@ For the slack matrix $S_n$ of the regular $n$-gon, the paper reports $\mathrm{ra
 
 **What you can verify here.** Python checks the ten-dimensional factorizations and specific lower-bound witnesses. Establishing that the lower-bound searches cover every case also requires the geometric argument in the paper and the C++ and SAT computations. We reran the Python checks and the three C++ tests below when preparing this repository. We did not repeat the full search. The repository contains neither a Lean formalization nor a standalone DRAT or LRAT proof trace.
 
+<!-- mathematical-illustration -->
+## Can nine facets cast a regular 30-sided shadow?
+
+A polygon can be the shadow of a higher-dimensional shape with surprisingly few flat faces, called facets. For each edge, write a row of distances from its line to all the vertices. This **slack matrix** has two zeros per row, one at each endpoint. Build a layer by assigning nonnegative weights to edges and vertices, then multiplying the two weights in each cell. By Yannakakis’s theorem, the minimum number of layers that add up to the matrix equals the minimum facet count.
+
+For the regular 30-gon, ten layers suffice. The paper’s geometric argument and computer searches rule out nine. In fact, every convex 30-gon needs at least ten facets. The paper settles the regular cases from 25 through 30, leaving 33 as the first open order.
+
+![Two strips of weights produce one matrix at a time as ten layers add up to the regular 30-gon’s slack matrix.](docs/intuition/motion.gif)
+
+The animation illustrates the upper bound of Vandaele, Gillis and Glineur with brightness scaled separately for each layer and a fixed scale for the sum. [Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## How the lower bound works
 
 If a factorization of inner dimension at most nine existed, the polygon could be obtained by projecting a higher-dimensional polytope with at most nine facets. The paper reduces the relevant dimensions to four and five.
