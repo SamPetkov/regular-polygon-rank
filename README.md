@@ -3,6 +3,8 @@
 **[Samuil Petkov](https://orcid.org/0009-0009-9889-253X)**  
 Department of Physics, École normale supérieure, Université PSL, Paris, France
 
+**[December 15 reproduction files](repro_bundle/).** The revised bundle includes the three cycle lists, a check of the vertex labels for all 322 polytopes and the revised paper verifier. Its [instructions](repro_bundle/README.md) use the local [manifest](repro_bundle/SHA256SUMS.txt). The commands below refer to the December 14 files.
+
 This repository accompanies the manuscript of December 14, 2026. It contains the [paper's witnesses](paper/anc/), [solver sources and inputs](solver/), and [verification records](checks/).
 
 For the slack matrix $S_n$ of the regular $n$-gon, the paper reports $\mathrm{rank}_{+}(S_n)=10$ for $25\leq n\leq32$. In other words, the smallest inner dimension of a factorization $S_n=WH$ with both factors entrywise nonnegative is ten.

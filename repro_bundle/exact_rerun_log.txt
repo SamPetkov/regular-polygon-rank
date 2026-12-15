@@ -1,0 +1,75 @@
+=== 0. SYSTEM & COMPILER ===
+g++ (Debian 8.3.0-6) 8.3.0
+fbb5050853c6d1c41dc596b5d43f07f8a93e6bb8be5636279d5dfb73908db224  exact_sign_tables.hpp
+=== 1. COMPILE ZERO-FLOAT EXACT CERTIFIERS (-Wall -Wextra -O3) ===
+=== 2. AUDIT D=4 V=9 SPHERES (1,296 LINKS + UNIQUENESS) & S_16 CONTROL ROOT ===
+[S_16 CONTROL ROOT] p=97, first primitive 16th root = 8 (root^8 mod 97 = 96)
+[D=4 V=9 SPHERE AUDIT PASS] 1,296/1,296 pairwise non-isomorphic closed 3-manifolds with all 9*1,296=11,664 vertex links certified 2-spheres in 20.54s!
+[POS CONTROL S_16 d=4 m=8 p=97] N=78 ell=5 s=4 p2=0 qrk=10 tgt=11 excluded=NO(GOOD!)
+=== 3. RE-VERIFY D=4 M=9 THEOREM A (33,170/33,170 EXACT MODULAR CHECKS) ===
+[CERT D=4, m=9 PASS 1] n=27 (p=109, root=81, gauge={0,1,2}): patterns=10 PASSED=10 FAILED=0 max_ell=23 max_s=23 max_deg=3 spike_dep=0 ell_gt_s=0 time=0.28s
+[CERT D=4, m=9 PASS 2] n=27 (p=163, root=64, gauge={2,9,17}): patterns=10 PASSED=10 FAILED=0 max_ell=23 max_s=23 max_deg=3 spike_dep=0 ell_gt_s=0 time=0.31s
+[CERT D=4, m=9 PASS 1] n=26 (p=157, root=64, gauge={0,1,2}): patterns=623 PASSED=623 FAILED=0 max_ell=23 max_s=23 max_deg=3 spike_dep=0 ell_gt_s=0 time=1.55s
+[CERT D=4, m=9 PASS 2] n=26 (p=313, root=269, gauge={2,9,17}): patterns=623 PASSED=623 FAILED=0 max_ell=23 max_s=23 max_deg=3 spike_dep=0 ell_gt_s=0 time=1.73s
+[CERT D=4, m=9 PASS 1] n=25 (p=151, root=125, gauge={0,1,2}): patterns=15952 PASSED=15952 FAILED=0 max_ell=24 max_s=24 max_deg=3 spike_dep=0 ell_gt_s=0 time=25.37s
+[CERT D=4, m=9 PASS 2] n=25 (p=251, root=64, gauge={2,9,17}): patterns=15952 PASSED=15952 FAILED=0 max_ell=24 max_s=24 max_deg=3 spike_dep=0 ell_gt_s=0 time=28.76s
+=== 4. ZERO-FLOAT EXACT VERIFICATION OF ENUMERATED CYCLES: (29,29), (29,28), (28,28), (27,27) ===
+[EXACT_CYCLES L=29 -> n=29] total=395 killed_sup=0 killed_det=395 SURVIVED=0
+[EXACT_CYCLES L=29 -> n=28] cycles=395 patterns=22910 killed_sup=0 killed_det=22910 SURVIVED_PATTERNS=0 SURVIVED_CYCLES=0
+[EXACT_CYCLES L=28 -> n=28] total=6844 killed_sup=0 killed_det=6844 SURVIVED=0
+[EXACT_CYCLES L=27 -> n=27] total=61214 killed_sup=0 killed_det=61214 SURVIVED=0
+=== 5. ZERO-FLOAT EXACT VERIFICATION OF ALL 8 DROPPED PAIRS (59,323,845 VSETS) ===
+[EXACT_DROP L=29 -> n=27] time=0.04s | cycles=395 vsets=160370 (fixed_sup=0, fixed_det=160370, branched=0) | br_pats=0 (sup=0, det=0) | SURVIVED=0
+[EXACT_DROP L=28 -> n=27] time=0.04s | cycles=6844 vsets=191632 (fixed_sup=0, fixed_det=191632, branched=0) | br_pats=0 (sup=0, det=0) | SURVIVED=0
+[EXACT_DROP L=29 -> n=26] time=0.25s | cycles=395 vsets=1443330 (fixed_sup=0, fixed_det=1443330, branched=0) | br_pats=0 (sup=0, det=0) | SURVIVED=0
+[EXACT_DROP L=28 -> n=26] time=0.35s | cycles=6844 vsets=2587032 (fixed_sup=0, fixed_det=2587032, branched=0) | br_pats=0 (sup=0, det=0) | SURVIVED=0
+[EXACT_DROP L=27 -> n=26] time=0.24s | cycles=61214 vsets=1652778 (fixed_sup=0, fixed_det=1652778, branched=0) | br_pats=0 (sup=0, det=0) | SURVIVED=0
+[EXACT_DROP L=29 -> n=25] time=1.10s | cycles=395 vsets=9381645 (fixed_sup=0, fixed_det=9381645, branched=0) | br_pats=0 (sup=0, det=0) | SURVIVED=0
+[EXACT_DROP L=28 -> n=25] time=2.65s | cycles=6844 vsets=22420944 (fixed_sup=0, fixed_det=22420944, branched=0) | br_pats=0 (sup=0, det=0) | SURVIVED=0
+[EXACT_DROP L=27 -> n=25] time=2.67s | cycles=61214 vsets=21486114 (fixed_sup=0, fixed_det=21486114, branched=0) | br_pats=0 (sup=0, det=0) | SURVIVED=0
+=== 6. ZERO-FLOAT POSITIVE CONTROL: VGG S_24 ON SPHERE 146 (MUST RETURN SURVIVED=1) ===
+[EXACT_CEGAR L=24 -> n=24 (D=0)] Eligible spheres: 1
+  progress 1/1 (25.3s): iters=1454 sc=4733 fc=0 sub=1699 SURV=1 cap=0
+[DONE EXACT_CEGAR L=24 -> n=24 (D=0)] time=25.28s | spheres=1 capped=0 | pre_cyc=145 pre_w6=(sup:0,det:364) | iters=1454 short_cl=(sup:0,det:4733) full_cl=0 subtours=1699 | SURVIVED=1
+s146 117 341 357 358 334 362 361 345 121 122 218 186 185 409 425 426 398 422 421 405 181 182 214 118
+=== 7. ZERO-FLOAT CEGAR CROSS-CHECKS: (28,28) AND (29,28) ===
+[EXACT_CEGAR L=28 -> n=28 (D=0)] Eligible spheres: 213
+  progress 50/213 (5.9s): iters=801 sc=4108 fc=0 sub=1194 SURV=0 cap=0
+  progress 100/213 (10.3s): iters=1385 sc=7511 fc=0 sub=2077 SURV=0 cap=0
+  progress 150/213 (12.9s): iters=1807 sc=10147 fc=0 sub=2659 SURV=0 cap=0
+  progress 200/213 (15.9s): iters=2402 sc=13312 fc=0 sub=3547 SURV=0 cap=0
+  progress 213/213 (16.8s): iters=2473 sc=13733 fc=0 sub=3630 SURV=0 cap=0
+[DONE EXACT_CEGAR L=28 -> n=28 (D=0)] time=16.85s | spheres=213 capped=0 | pre_cyc=31903 pre_w6=(sup:0,det:80174) | iters=2473 short_cl=(sup:0,det:13733) full_cl=0 subtours=3630 | SURVIVED=0
+[EXACT_CEGAR L=29 -> n=28 (D=1)] Eligible spheres: 126
+  progress 50/126 (2.4s): iters=338 sc=535 fc=0 sub=338 SURV=0 cap=0
+  progress 100/126 (4.5s): iters=806 sc=1264 fc=0 sub=820 SURV=0 cap=0
+  progress 126/126 (5.4s): iters=957 sc=1507 fc=0 sub=972 SURV=0 cap=0
+[DONE EXACT_CEGAR L=29 -> n=28 (D=1)] time=5.40s | spheres=126 capped=0 | pre_cyc=18874 pre_w6=(sup:0,det:0) | iters=957 short_cl=(sup:0,det:1507) full_cl=0 subtours=972 | SURVIVED=0
+=== 8. ZERO-FLOAT EXACT CEGAR FOR (26,26), (26,25), (25,25) (263 POLYTOPES EACH) ===
+[EXACT_CEGAR L=26 -> n=26 (D=0)] Eligible spheres: 263
+  progress 50/263 (81.8s): iters=15776 sc=74257 fc=0 sub=20481 SURV=0 cap=0
+  progress 100/263 (148.1s): iters=31423 sc=148094 fc=0 sub=40587 SURV=0 cap=0
+  progress 150/263 (186.1s): iters=41521 sc=198145 fc=0 sub=53708 SURV=0 cap=0
+  progress 200/263 (225.3s): iters=52026 sc=254285 fc=0 sub=67226 SURV=0 cap=0
+  progress 250/263 (242.5s): iters=57875 sc=281434 fc=0 sub=74451 SURV=0 cap=0
+  progress 263/263 (253.6s): iters=61493 sc=297776 fc=0 sub=79011 SURV=0 cap=0
+[DONE EXACT_CEGAR L=26 -> n=26 (D=0)] time=253.63s | spheres=263 capped=0 | pre_cyc=39779 pre_w6=(sup:0,det:100283) | iters=61493 short_cl=(sup:0,det:297776) full_cl=0 subtours=79011 | SURVIVED=0
+[EXACT_CEGAR L=26 -> n=25 (D=1)] Eligible spheres: 263
+  progress 50/263 (164.7s): iters=123311 sc=245327 fc=134 sub=82158 SURV=0 cap=0
+  progress 100/263 (286.2s): iters=226130 sc=449191 fc=212 sub=151327 SURV=0 cap=0
+  progress 150/263 (358.2s): iters=310295 sc=616476 fc=299 sub=207555 SURV=0 cap=0
+  progress 200/263 (437.4s): iters=387360 sc=767519 fc=358 sub=260680 SURV=0 cap=0
+  progress 250/263 (468.0s): iters=434732 sc=861104 fc=535 sub=292260 SURV=0 cap=0
+  progress 263/263 (489.9s): iters=462682 sc=917286 fc=593 sub=310290 SURV=0 cap=0
+[DONE EXACT_CEGAR L=26 -> n=25 (D=1)] time=489.90s | spheres=263 capped=0 | pre_cyc=39779 pre_w6=(sup:0,det:0) | iters=462682 short_cl=(sup:0,det:917286) full_cl=593 subtours=310290 | SURVIVED=0
+[EXACT_CEGAR L=25 -> n=25 (D=0)] Eligible spheres: 263
+  progress 50/263 (343.1s): iters=50612 sc=195741 fc=0 sub=64803 SURV=0 cap=0
+  progress 100/263 (580.2s): iters=96815 sc=378866 fc=0 sub=124095 SURV=0 cap=0
+  progress 150/263 (728.7s): iters=127783 sc=510026 fc=0 sub=163963 SURV=0 cap=0
+  progress 200/263 (879.0s): iters=160523 sc=654010 fc=0 sub=206566 SURV=0 cap=0
+  progress 250/263 (941.5s): iters=179532 sc=732450 fc=0 sub=230249 SURV=0 cap=0
+  progress 263/263 (980.6s): iters=190025 sc=772644 fc=0 sub=243244 SURV=0 cap=0
+[DONE EXACT_CEGAR L=25 -> n=25 (D=0)] time=980.59s | spheres=263 capped=0 | pre_cyc=39779 pre_w6=(sup:0,det:100283) | iters=190025 short_cl=(sup:0,det:772644) full_cl=0 subtours=243244 | SURVIVED=0
+=== 9. CHECK SURVIVOR FILES ===
+101 surv_exact_ctrl_s24.txt
+=== ALL ZERO-FLOAT EXACT RERUNS COMPLETED SUCCESSFULLY ===
