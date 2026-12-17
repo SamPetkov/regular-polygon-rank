@@ -1,0 +1,53 @@
+/-
+Copyright (c) 2026 Samuil Petkov. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuil Petkov
+-/
+import RegularPolygonRank
+
+#print axioms RegularPolygonRank.nonnegRank_diag_scale
+#print axioms RegularPolygonRank.nonnegRank_reindex
+#print axioms RegularPolygonRank.slackMatrix_eq_geom_distance
+#print axioms RegularPolygonRank.slackProfile_eq_two_mul_sin_mul_sin
+#print axioms RegularPolygonRank.slackProfile_palindromic
+#print axioms RegularPolygonRank.slackMatrix_eq_zero_iff
+#print axioms RegularPolygonRank.slackDet_even_palindromic_zero
+#print axioms RegularPolygonRank.slackDet_pos_of_zero_offdiag
+#print axioms RegularPolygonRank.hasNonnegFactorization_slackMatrix_vgg
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_le_two_mul
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_le_two_mul_sub_one
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_16_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_24_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_le_ten
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_25_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_26_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_27_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_28_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_29_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_30_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_31_le
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_32_le
+#print axioms RegularPolygonRank.fooling_set_lower_bound
+#print axioms RegularPolygonRank.three_le_nonnegRank_slackMatrix
+#print axioms RegularPolygonRank.four_le_nonnegRank_slackMatrix
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_3
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_4
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_5
+#print axioms RegularPolygonRank.singleton_det_le_zero_of_support
+#print axioms RegularPolygonRank.singleton_det_le_zero_of_limit
+#print axioms RegularPolygonRank.no_slack_limiting_factorization_of_singleton_det_pos
+#print axioms RegularPolygonRank.short_arc_obstruction_sound
+#print axioms RegularPolygonRank.dropped_vertex_fixed_rows_sound
+#print axioms RegularPolygonRank.chebQ_root_lower_bound
+#print axioms RegularPolygonRank.chebQ_root_upper_bound
+#print axioms RegularPolygonRank.slackDet_27_2_4_8_25_bounds
+#print axioms RegularPolygonRank.slackDet_28_2_4_8_26_gt
+#print axioms RegularPolygonRank.slackDet_29_2_4_8_27_gt
+#print axioms RegularPolygonRank.dualUbtF_9_4
+#print axioms RegularPolygonRank.dualUbtF_9_5
+#print axioms RegularPolygonRank.sphere146_gale_nullspace
+#print axioms RegularPolygonRank.sphere146_closed_pseudomanifold
+#print axioms RegularPolygonRank.cycS146_embedded_and_support_exact
+#print axioms RegularPolygonRank.cycle0_no_rank9_limiting_factorization
+#print axioms RegularPolygonRank.cycle0_no_rank9_factorization
+#print axioms RegularPolygonRank.nonnegRank_slackMatrix_eq_ten_of_no_rank_nine

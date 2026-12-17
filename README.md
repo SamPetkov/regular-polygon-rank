@@ -1,5 +1,7 @@
 # Exact Nonnegative Rank of Regular n-Gon Slack Matrices for 25 ≤ n ≤ 32
 
+[Lean proofs](lean/) · [Scope and assumptions](lean/SCOPE.md) · [Axiom checks for 46 declarations](lean/VERIFICATION.md) · [Replay instructions](lean/REPLAY.md)
+
 **[Samuil Petkov](https://orcid.org/0009-0009-9889-253X)**  
 Department of Physics, École normale supérieure, Université PSL, Paris, France
 
@@ -9,7 +11,7 @@ This repository accompanies the manuscript of December 14, 2026. It contains the
 
 For the slack matrix $S_n$ of the regular $n$-gon, the paper reports $\mathrm{rank}_{+}(S_n)=10$ for $25\leq n\leq32$. In other words, the smallest inner dimension of a factorization $S_n=WH$ with both factors entrywise nonnegative is ten.
 
-**What you can verify here.** Python checks the ten-dimensional factorizations and specific lower-bound witnesses. Establishing that the lower-bound searches cover every case also requires the geometric argument in the paper and the C++ and SAT computations. We reran the Python checks and the three C++ tests below when preparing this repository. We did not repeat the full search. The repository contains neither a Lean formalization nor a standalone DRAT or LRAT proof trace.
+**What you can verify here.** Python checks the ten-dimensional factorizations and specific lower-bound witnesses. Establishing that the lower-bound searches cover every case also requires the geometric argument in the paper and the C++ and SAT computations. We reran the Python checks and the three C++ tests below when preparing this repository. We did not repeat the full search. The SAT exclusion still lacks a standalone DRAT or LRAT proof trace.
 
 <!-- mathematical-illustration -->
 ## Can nine facets cast a regular 30-sided shadow?
